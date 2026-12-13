@@ -14,7 +14,7 @@ services:
       DEPLOY: ${DEPLOY:-}
       # 用环境变量直接启用 management 鉴权
       MANAGEMENT_PASSWORD: ${MGMT_KEY:?MGMT_KEY is required}
-      TZ: Asia/Shanghai
+      TZ: ${TZ:-Asia/Shanghai}
     ports:
       - "8317:8317"
       - "8185:8085"
